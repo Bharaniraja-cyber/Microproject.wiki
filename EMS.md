@@ -1,16 +1,17 @@
 # Employee Management System
 ### Frontend for Employee management system
 ![Screenshot (96)](https://github.com/user-attachments/assets/32749303-2671-45fc-b6c3-266c83b99676)
-### To store the data with the help of Json-Server<br>
+### To store the data with the help of Json Server <br>
 ![Screenshot (97)](https://github.com/user-attachments/assets/b3b2b368-d40f-4f0a-8c59-b066de1494f1)
 <br>
-## using HTTP methods to perform CRUD operations to store in Json server for employee management system
+## using HTTP methods to perform CRUD operations to store data in Json server for employee management system
 *******
 ### HTTP methods
 1. Put
 2. Post
 3. Get
 4. Delete
+***
 ***
 ## Insert
 ### Adding an employee with requirements
