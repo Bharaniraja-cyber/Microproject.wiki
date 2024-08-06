@@ -1,5 +1,5 @@
 # STUDENT MANAGEMENT SYSTEM
-
+## Frontend using Angular
 ![Screenshot (106)](https://github.com/user-attachments/assets/15bb8efa-6198-48a0-9e14-593421be4ad8)
 ![Screenshot (107)](https://github.com/user-attachments/assets/318372af-35d3-4c27-8be5-8a818691eac8)
 ### All the input fields are required and each has its own pattern to get data
